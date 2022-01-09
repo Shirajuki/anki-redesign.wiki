@@ -23,7 +23,7 @@ This list will help you find out if the add-on is compatible with Anki-redesign 
 
 ## Fixes:
 
-<details open>
+<details>
 <summary><strong>Review Heatmap</strong></summary>
   
 ```diff
