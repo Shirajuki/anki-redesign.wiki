@@ -9,7 +9,7 @@ This list will help you find out if the add-on is compatible with Anki-redesign 
 
 ***
 
-## Compatibility list:
+## Compatibility list
 
 | Title | Tested | Version | Status |
 |-------|--------|---------|--------|
@@ -21,7 +21,7 @@ This list will help you find out if the add-on is compatible with Anki-redesign 
 
 ***
 
-## Fixes:
+## Fixes
 The fixes below has to be done on the respective addons source code in order to get the Anki-redesign add-on to work with it. This is mainly due to the author of the addon having misconfigured their code, introducing breaking changes to the default Anki code. Adding these fixes will not only fix the breaking changes, but also potentially make the said addon be more compatible with some other addons too.
 
 <details>
