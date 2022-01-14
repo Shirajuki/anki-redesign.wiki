@@ -19,7 +19,7 @@ This list will help you find out if the add-on is compatible with Anki-redesign 
 | [Large and Colorful Buttons](https://ankiweb.net/shared/info/1829090218) |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 | [AnkiConnect]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 | [AwesomeTTS - Add speech to your flashcards]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
-| [Button Colours (Good, Again)]() | 14/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Almost%20Perfect&color=yellowgreen)
+| [Button Colours (Good, Again)]() | 14/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
 | [Batch Editing]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 | [Mini Format Pack]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 | [Searching, PDF Reading & Note-Taking in Add Dialog]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
