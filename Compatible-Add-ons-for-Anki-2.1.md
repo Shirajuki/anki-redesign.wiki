@@ -2,6 +2,7 @@ Welcome to the Anki-redesign wiki / Compatibility list!
 This list will help you find out if the add-on is compatible with Anki-redesign and to what extent. The compatibility key explaining exactly what each status color means can be found below along with the list. 😊 
 
 ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
+![](https://img.shields.io/static/v1?label=&message=Almost%20Perfect&color=yellowgreen)
 ![](https://img.shields.io/static/v1?label=&message=Manual%20fix%20needed&color=important)
 ![](https://img.shields.io/static/v1?label=&message=Nope&color=critical)
 ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
@@ -18,7 +19,7 @@ This list will help you find out if the add-on is compatible with Anki-redesign 
 | [Large and Colorful Buttons](https://ankiweb.net/shared/info/1829090218) |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 | [AnkiConnect]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 | [AwesomeTTS - Add speech to your flashcards]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
-| [Button Colours (Good, Again)]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
+| [Button Colours (Good, Again)]() | 14/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Almost%20Perfect&color=yellowgreen)
 | [Batch Editing]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 | [Mini Format Pack]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 | [Searching, PDF Reading & Note-Taking in Add Dialog]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
@@ -55,9 +56,6 @@ This list will help you find out if the add-on is compatible with Anki-redesign 
 | [Improved Quizlet to Anki 2.1 Importer]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 | [Zoom 2.1]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 | [Progress Bar]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
-| [not maintained, don't use]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
-| [ReviewHeatmap]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
-| [Heatmap]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 
 
 ***
