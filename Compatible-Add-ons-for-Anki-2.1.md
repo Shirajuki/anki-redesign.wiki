@@ -54,6 +54,7 @@ This list will help you find out if the add-on is compatible with Anki-redesign 
 | [Improved Quizlet to Anki 2.1 Importer]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 | [Zoom 2.1]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
 | [Progress Bar]() |  |  | ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
+| [Paste Images As WebP](https://ankiweb.net/shared/info/1151815987) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
 
 
 ***
