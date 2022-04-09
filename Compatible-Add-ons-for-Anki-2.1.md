@@ -71,7 +71,7 @@ This list will help you find out if the add-on is compatible with Anki-redesign 
 | [load balancer](https://ankiweb.net/shared/info/1417170896) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
 | [Maximum image height and width in card editor](https://ankiweb.net/shared/info/229181581) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
 | [More Decks Stats and Time Left](https://ankiweb.net/shared/info/1556734708) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
-| [More Overview Stats 2.1](https://ankiweb.net/shared/info/738807903) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
+| [More Overview Stats 2.1](https://ankiweb.net/shared/info/738807903) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Almost%20Perfect&color=yellowgreen)
 | [Opening the same window multiple time](https://ankiweb.net/shared/info/354407385) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
 
 
