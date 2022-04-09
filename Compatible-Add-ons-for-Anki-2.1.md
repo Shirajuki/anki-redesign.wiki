@@ -2,7 +2,7 @@ Welcome to the Anki-redesign wiki / Compatibility list!
 This list will help you find out if the add-on is compatible with Anki-redesign and to what extent. The compatibility key explaining exactly what each status color means can be found below along with the list. 😊 
 
 ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
-![](https://img.shields.io/static/v1?label=&message=Almost%20Perfect&color=yellowgreen)
+![](https://img.shields.io/static/v1?label=&message=Fix%20through%20config&color=yellowgreen)
 ![](https://img.shields.io/static/v1?label=&message=Manual%20fix%20needed&color=important)
 ![](https://img.shields.io/static/v1?label=&message=Nope&color=critical)
 ![](https://img.shields.io/static/v1?label=&message=Not%20tested&color=inactive)
@@ -71,7 +71,7 @@ This list will help you find out if the add-on is compatible with Anki-redesign 
 | [load balancer](https://ankiweb.net/shared/info/1417170896) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
 | [Maximum image height and width in card editor](https://ankiweb.net/shared/info/229181581) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
 | [More Decks Stats and Time Left](https://ankiweb.net/shared/info/1556734708) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
-| [More Overview Stats 2.1](https://ankiweb.net/shared/info/738807903) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Almost%20Perfect&color=yellowgreen)
+| [More Overview Stats 2.1](https://ankiweb.net/shared/info/738807903) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Fix%20through%20config&color=yellowgreen)
 | [Opening the same window multiple time](https://ankiweb.net/shared/info/354407385) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
 
 
