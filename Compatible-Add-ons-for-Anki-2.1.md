@@ -39,7 +39,8 @@ This list will help you find out if the add-on is compatible with Anki-redesign 
 | [More Decks Stats and Time Left](https://ankiweb.net/shared/info/1556734708) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
 | [More Overview Stats 2.1](https://ankiweb.net/shared/info/738807903) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Fix%20through%20config&color=yellowgreen)
 | [Opening the same window multiple time](https://ankiweb.net/shared/info/354407385) | 19/01/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Perfect&color=success)
-| [https://ankiweb.net/shared/info/1136455830](https://ankiweb.net/shared/info/1136455830) | 04/07/2022 | 2.1.49 | ![](https://img.shields.io/static/v1?label=&message=Fix%20through%20config&color=yellowgreen)
+| [Advanced Review Bottom Bar](https://ankiweb.net/shared/info/1136455830) | 04/07/2022 | 2.1.54 | ![](https://img.shields.io/static/v1?label=&message=Fix%20through%20config&color=yellowgreen)
+| [No Distractions Full Screen](https://github.com/mobedoor/No-Distractions-Full-Screen) | 04/07/2022 | 2.1.54 | ![](https://img.shields.io/static/v1?label=&message=Fix%20through%20config&color=yellowgreen)
 
 
 ***
